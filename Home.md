@@ -1,5 +1,8 @@
 # Unity　使い方
 
+最初のリポジトリクローンはここ
+https://docs.github.com/ja/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository
+
 ***
 ## ブランチを持ってくる
 1. masterをpullする
